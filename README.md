@@ -2,7 +2,11 @@
 
 這是一個教學用的範例專案，示範如何建立一個能判斷輸入文本由 AI 或 Human 撰寫的偵測器。
 
-主要功能：
+## 🌐 線上 Demo
+
+**立即體驗：** https://7114064042-ai-article-detection.streamlit.app/
+
+## 主要功能：
 
 - 提供三種模型選項：
   - `simple`：sklearn (TF-IDF + LogisticRegression)

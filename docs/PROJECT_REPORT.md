@@ -50,7 +50,7 @@
 ┌───────▼──────┐ ┌──▼───────┐ ┌──▼─────────┐
 │ Simple Model │ │Transform.│ │ Feature    │
 │ (sklearn +   │ │ (Hugging │ │ Engineer   │
-│  TF-IDF)     │ │  Face)   │ │ (Rule-based)│
+│  TF-IDF)     │ │  Face)   │ │(Rule-based)│
 └──────────────┘ └──────────┘ └────────────┘
         │            │            │
         └────────────┼────────────┘
@@ -447,7 +447,7 @@ Streamlit 原生組件有限，需搭配 HTML/CSS 客製化。
 - 🎨 UI 設計：完全由 AI 提供 CSS 樣式
 
 ### 對話紀錄摘要
-（完整對話紀錄請見 `docs/chatgpt_conversation.json`）
+（完整對話紀錄請見 `docs/copilot_chat.txt`）
 
 **關鍵對話片段：**
 
