@@ -1,0 +1,2 @@
+This is a placeholder for saved models.
+When you train a real model, save it here as a binary .pkl or joblib file.

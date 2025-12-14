@@ -1,0 +1,11 @@
+# Sample texts (示範)
+
+--- HUMAN EXAMPLES ---
+I had a wonderful time visiting my grandparents last summer. The smell of the sea and the sound of the waves made it unforgettable.
+
+My sister baked a cake for my birthday and everyone loved it. We sang and celebrated until late.
+
+--- AI EXAMPLES ---
+This research proposes a novel architecture that integrates attention-based pooling with convolutional modules, achieving state-of-the-art performance on multiple benchmarks.
+
+The model leverages large-scale pretraining and fine-tuning strategies to adapt to downstream tasks efficiently.
